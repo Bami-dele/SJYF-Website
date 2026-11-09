@@ -1,0 +1,17 @@
+# Cloudflare Pages Redirects
+#
+# Cloudflare Pages automatically provides clean URLs for all HTML files out of the box:
+#   - events.html is served at /events (and /events.html automatically redirects to /events)
+#   - units.html is served at /units (and /units.html automatically redirects to /units)
+#   - register/mowap.html is served at /register/mowap
+#   - register/success.html is served at /register/success
+#
+# DO NOT add "200 rewrite" rules (like /events /events.html 200) here, as Cloudflare Pages
+# will treat them as conflicting with its native clean URLs, causing an infinite redirect loop
+# (ERR_TOO_MANY_REDIRECTS).
+#
+# The rules below only exist for backward compatibility if someone accesses legacy URLs:
+/register-mowap.html    /register/mowap    301
+/register-mowap         /register/mowap    301
+/register-success.html  /register/success  301
+/register-success       /register/success  301
