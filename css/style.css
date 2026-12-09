@@ -27,6 +27,42 @@
 *::before,
 *::after {
   box-sizing: border-box;
+   /* =========================================
+   SLIDE-IN BUTTON (Our Empowerment Program)
+   ========================================= */
+
+.slide-ready .slide-in {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.slide-ready .slide-in.is-in {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.btn-arrow {
+  display: inline-block;
+  margin-left: 6px;
+  transition: transform 0.3s ease;
+}
+
+.btn:hover .btn-arrow,
+.btn:focus-visible .btn-arrow {
+  transform: translateX(6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-ready .slide-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .btn-arrow {
+    transition: none;
+  }
+}
 }
 
 html {
