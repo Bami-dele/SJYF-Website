@@ -186,6 +186,9 @@
           <h2>SJYF EMPOWERMENT PROGRAM</h2>
         </div>
 
+        <p class="empower-join-link">
+          <a href="#empowerment-join" class="btn btn-green">Join the Empowerment Database</a>
+        </p>
         <!-- EMPOWERMENT MODEL -->
         <h3>EMPOWERMENT MODEL: 2026 ANNUAL PLAN</h3>
         <p>
@@ -225,6 +228,77 @@
           <li>Discussion with Network Partner representatives, member body executives, and Empowerment Board members around SJYF events.</li>
         </ul>
 
+        <!-- EMPOWERMENT DATABASE SIGN-UP -->
+        <div class="empower-join" id="empowerment-join">
+          <h3>JOIN THE EMPOWERMENT DATABASE</h3>
+          <p>
+            Register to be part of the SJYF Empowerment Program. Your details help the Advisory Group
+            match you with mentoring, resources and opportunities.
+          </p>
+
+          <form name="empowerment-database" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="empower-form">
+            <input type="hidden" name="form-name" value="empowerment-database">
+            <p class="empower-hidden">
+              <label>Leave this empty: <input name="bot-field"></label>
+            </p>
+
+            <label>
+              Full name
+              <input type="text" name="name" required autocomplete="name">
+            </label>
+
+            <label>
+              Phone (WhatsApp)
+              <input type="tel" name="phone" required autocomplete="tel">
+            </label>
+
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email">
+            </label>
+
+            <label>
+              I am a…
+              <select name="status" required>
+                <option value="">Choose one</option>
+                <option>Student</option>
+                <option>Graduate / NYSC</option>
+                <option>Working professional</option>
+                <option>Business owner</option>
+                <option>Job seeker</option>
+              </select>
+            </label>
+
+            <label>
+              Field of study or profession
+              <input type="text" name="field">
+            </label>
+
+            <label>
+              What support would help you most?
+              <select name="support">
+                <option value="">Choose one</option>
+                <option>Mentoring</option>
+                <option>Skills training</option>
+                <option>Career and job opportunities</option>
+                <option>Business support</option>
+                <option>Academic support</option>
+              </select>
+            </label>
+
+            <label class="empower-full">
+              Skills, interests or anything else we should know
+              <textarea name="notes" rows="4"></textarea>
+            </label>
+
+            <label class="empower-check empower-full">
+              <input type="checkbox" name="consent" value="yes" required>
+              I agree that SJYF can store these details and contact me about the Empowerment Program.
+            </label>
+
+            <button type="submit" class="btn btn-green empower-full">Join the Database</button>
+          </form>
+        </div>
       </div>
     </section>
     <!-- CTA -->
