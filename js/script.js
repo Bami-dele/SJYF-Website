@@ -204,3 +204,21 @@ if (propheticToggle && propheticExtra) {
 // ----- Automatic footer year -----
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
+/* ---------- Slide-in elements ---------- */
+(function () {
+  var items = document.querySelectorAll('.slide-in');
+  if (!items.length || !('IntersectionObserver' in window)) return;
+
+  document.documentElement.classList.add('slide-ready');
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.4 });
+
+  items.forEach(function (item) { observer.observe(item); });
+})();
