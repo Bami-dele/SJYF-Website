@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Registration Completed | The SJYF Tribe</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#5b2a86">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="images/logo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+      font-family: 'Figtree', sans-serif;
+      background: #faf6ec; /* cream */
+    }
+
+    .success-wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* Banner picture at the top */
+    .success-banner {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      aspect-ratio: 16 / 7;
+      background: linear-gradient(120deg, #5b2a86, #7851a9, #3f8f84, #5b2a86);
+      background-size: 300% 300%;
+      animation: rise 0.6s ease both, shift 10s ease-in-out infinite;
+    }
+
+    /* Floating circles: an animated picture that always shows */
+    .success-bubble {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.18);
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .b1 { width: 140px; height: 140px; top: -30px; right: 8%; }
+    .b2 { width: 70px; height: 70px; bottom: 18%; right: 32%; animation-delay: 1.2s; }
+    .b3 { width: 44px; height: 44px; top: 22%; left: 58%; animation-delay: 2.4s; }
+    .b4 { width: 100px; height: 100px; bottom: -40px; right: -20px; background: rgba(95, 196, 176, 0.35); animation-delay: 0.6s; }
+
+    .success-banner img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .success-banner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(91, 42, 134, 0.6), rgba(91, 42, 134, 0.05));
+    }
+
+    /* Words on the banner (also show if the photo can't load) */
+    .success-banner-text {
+      position: absolute;
+      left: 24px;
+      bottom: 20px;
+      z-index: 1;
+      color: #fff;
+    }
+
+    .success-banner-text p {
+      margin: 0 0 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+    }
+
+    .success-banner-text strong {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(1.4rem, 5vw, 2rem);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    /* The cream card */
+    .success-card {
+      margin-top: 20px;
+      padding: 40px 28px 48px;
+      text-align: center;
+      background: #fbf3dc; /* cream */
+      border-radius: 16px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+      animation: rise 0.6s 0.15s ease both;
+    }
+
+    /* Animated tick */
+    .success-check {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 24px;
+    }
+
+    .success-check circle {
+      fill: none;
+      stroke: #5fc4b0;
+      stroke-width: 4;
+      stroke-dasharray: 280;
+      stroke-dashoffset: 280;
+      animation: draw 0.8s 0.4s ease forwards;
+    }
+
+    .success-check path {
+      fill: none;
+      stroke: #5fc4b0;
+      stroke-width: 6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 80;
+      stroke-dashoffset: 80;
+      animation: draw 0.5s 1.1s ease forwards;
+    }
+
+    .success-card h1 {
+      margin: 0;
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(1.8rem, 6vw, 2.6rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+      color: #5b2a86;
+    }
+
+    .success-note {
+      margin: 18px 0 0;
+      font-size: 1.05rem;
+      color: #333;
+    }
+
+    .success-again {
+      display: inline-block;
+      margin-top: 22px;
+      font-size: 1.05rem;
+      color: #1a5fd0;
+      text-decoration: underline;
+    }
+
+    .success-again:hover,
+    .success-again:focus-visible {
+      color: #5b2a86;
+    }
+
+    @keyframes shift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-14px); }
+    }
+
+    @keyframes draw {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .success-banner,
+      .success-card,
+      .success-bubble {
+        animation: none;
+      }
+      .success-check circle,
+      .success-check path {
+        animation: none;
+        stroke-dashoffset: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="success-wrap">
+
+    <!-- Banner picture: change the file name to use another photo -->
+    <div class="success-banner">
+      <span class="success-bubble b1"></span>
+      <span class="success-bubble b2"></span>
+      <span class="success-bubble b3"></span>
+      <span class="success-bubble b4"></span>
+      <img src="/images/group.jpeg" alt="The SJYF Tribe together" onerror="this.remove()">
+      <div class="success-banner-text">
+        <p>THE SJYF TRIBE</p>
+        <strong>Youth Empowerment</strong>
+      </div>
+    </div>
+
+    <div class="success-card">
+      <svg class="success-check" viewBox="0 0 96 96" aria-hidden="true">
+        <circle cx="48" cy="48" r="44"/>
+        <path d="M28 50 L42 64 L68 34"/>
+      </svg>
+
+      <h1>YOUTH EMPOWERMENT REGISTRATION COMPLETED</h1>
+      <p class="success-note">Your response has been recorded.</p>
+      <a class="success-again" href="/empowerment#empowerment-join">Submit another response</a>
+    </div>
+
+  </main>
+
+</body>
+</html>
