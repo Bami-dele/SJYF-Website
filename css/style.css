@@ -1690,4 +1690,25 @@ button {
     font-size: 13px;
   }
 }
+/* ---------- Live date and time ---------- */
+.live-clock {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  backdrop-filter: blur(4px);
+}
 
+.live-clock-dot {
+  color: #5fc4b0;
+}
+
+#live-time {
+  font-variant-numeric: tabular-nums;
+}
